@@ -1,7 +1,7 @@
 # Versions exactes des outils de lint : les mêmes en local et dans la CI
 actionlint-py==1.7.12.25
-clang-format==23.1.4
+clang-format==23.1.5
 clang-tidy==23.1.4
-ruff==0.17.3
+ruff==0.17.6
 shellcheck-py==0.11.0.1
-zizmor==1.31.1
+zizmor==1.33.1
